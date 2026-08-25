@@ -1,0 +1,39 @@
+h1{
+    font-size: 50;
+   color:red;
+}
+
+p{ font-size: 30;
+color: #0c10e3;
+}
+
+h2{
+color: #041719;
+margin-top: 20;  
+}
+
+li{
+color: rgb(8, 171, 182);    
+}
+
+img{
+    height: 300px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+button{
+   background-color:#041719 ; 
+    padding: 10px;
+    margin: 15px;
+    color: aliceblue;
+    border-radius: 15px;
+}
+
+
+
+
+
+
+
+
